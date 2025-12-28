@@ -1,0 +1,4 @@
+# Requirements for QualGent_Challenge
+
+google-adk==1.15.1; python_version>="3.9"
+pytest-asyncio==1.2.0
